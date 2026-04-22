@@ -20,7 +20,7 @@ O projeto é uma representação de uma "landing page" com uma empresa fictícia
 
 ### Links
 
-- Site do projeto: [Projeto](https://bruno-nog.github.io/landing-page-with-grid-agencia-xyz/)
+- Site do projeto: [Projeto](https://brun0gue.github.io/LANDING-PAGE-COM-GRID/)
 
 
 ### Feito com:
